@@ -92,6 +92,12 @@ artifacts:
   authentication/microsoft-azure-api-management-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/microsoft-azure-api-management-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -494,6 +500,9 @@ artifacts:
   collections/microsoft-azure-api-management-workspacepolicy-api.postman_collection.json:
     method: derived
     evidence: openapi/microsoft-azure-api-management-workspacepolicy-api
+  compliance/microsoft-azure-api-management-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/microsoft-azure-api-management-conformance.yml:
     method: searched
     evidence: declared in the artifact
@@ -501,6 +510,9 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   data-model/microsoft-azure-api-management-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/microsoft-azure-api-management-problem-types.yml:
     method: derived
     evidence: declared in the artifact
   examples/ai-gateway-chat-completion-request-example.json:
@@ -656,6 +668,159 @@ artifacts:
   json-schema/ai-gateway-mcp-response-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-access-information-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-access-information-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-access-information-create-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-access-information-secrets-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-access-information-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-alias-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-alias-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-alias-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-api-key-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-api-key-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-api-key-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-api-key-values-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-check-name-availability-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-check-name-availability-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-credential-value-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-model-provider-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-model-provider-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-model-provider-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-model-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-model-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-model-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-telemetry-exporter-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-telemetry-exporter-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-telemetry-exporter-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-tool-server-oauth2-login-links-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-tool-server-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-tool-server-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-tool-server-secrets-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-tool-server-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-workspace-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-ai-gateway-workspace-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-all-policies-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-create-or-update-parameter-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-detail-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-gateway-config-connection-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-gateway-config-connection-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-gateway-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-gateway-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-gateway-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-service-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-service-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-skus-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-workspace-links-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-management-workspace-links-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-api-update-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-apicollection-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -680,10 +845,61 @@ artifacts:
   json-schema/microsoft-azure-api-management-apisummary-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-access-policy-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-access-policy-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-confirm-consent-code-request-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-login-request-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-login-response-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-provider-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-provider-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-server-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-server-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-server-secrets-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-authorization-server-update-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-cache-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-cache-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-cache-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-chatcompletionrequest-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-chatcompletionresponse-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-client-secret-contract-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-completionrequest-schema.json:
@@ -692,13 +908,64 @@ artifacts:
   json-schema/microsoft-azure-api-management-completionresponse-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-connectivity-check-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-connectivity-check-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-content-item-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-content-item-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-content-type-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-deleted-service-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-deleted-services-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-deploy-configuration-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-diagnostic-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-diagnostic-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-diagnosticcollection-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-diagnosticcontract-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-documentation-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-documentation-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-documentation-update-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-domain-ownership-identifier-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-domainownershipidentifierresult-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-email-template-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-email-template-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-email-template-update-parameters-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-embeddingrequest-schema.json:
@@ -707,13 +974,61 @@ artifacts:
   json-schema/microsoft-azure-api-management-embeddingresponse-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-gateway-resource-sku-results-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-gateway-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-gatewayresponse-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-group-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-group-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-health-status-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-healthstatus-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-identity-provider-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-identity-provider-create-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-identity-provider-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-identity-provider-update-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-internal-status-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-internalstatus-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-issue-attachment-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-issue-attachment-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-issue-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-issue-comment-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-issue-comment-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-issue-contract-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-mcprequest-schema.json:
@@ -722,7 +1037,103 @@ artifacts:
   json-schema/microsoft-azure-api-management-mcpresponse-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-network-status-contract-by-location-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-network-status-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-open-id-connect-provider-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-openid-connect-provider-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-openid-connect-provider-update-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-operation-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-operation-result-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-operation-status-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-operationlistresult-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-outbound-environment-endpoint-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-policy-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-policy-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-policy-description-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-policy-restriction-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-policy-restriction-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-policy-restriction-update-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-config-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-config-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-delegation-settings-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-page-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-revision-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-revision-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-setting-validation-key-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-settings-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-signin-settings-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-portal-signup-settings-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-private-endpoint-connection-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-private-endpoint-connection-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-private-endpoint-connection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-private-link-resource-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-private-link-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-product-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-product-list-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-productlist-schema.json:
@@ -731,7 +1142,82 @@ artifacts:
   json-schema/microsoft-azure-api-management-productsummary-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-quota-counter-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-quota-counter-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-quota-counter-value-update-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-recipient-email-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-recipient-email-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-recipient-user-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-recipient-user-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-region-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-report-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-request-report-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-save-configuration-parameter-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-service-name-availability-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-servicenameavailabilityresult-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-subscription-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-tag-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-tag-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-tag-resource-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-tenant-configuration-sync-state-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-tenant-settings-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-tenant-settings-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-user-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-user-contract-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-user-identity-collection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-user-profile-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-user-token-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/microsoft-azure-api-management-user-token-result-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/microsoft-azure-api-management-userprofile-schema.json:
@@ -767,7 +1253,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -833,6 +1319,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/microsoft-azure-api-management-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -851,6 +1340,426 @@ artifacts:
   onboarding/azure-apim-api-auth.mjs:
     method: unknown
     evidence: no authorship recorded
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-AIGateway-stable-2026-11-01-openapi.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-AIGateway-stable-2026-11-01-openapi.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apigateway.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apigateway.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimallpolicies.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimallpolicies.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimanagement.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimanagement.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimapis.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimapis.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimapisByTags.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimapisByTags.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimapiversionsets.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimapiversionsets.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimauthorizationproviders.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimauthorizationproviders.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimauthorizationservers.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimauthorizationservers.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimbackends.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimbackends.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimcaches.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimcaches.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimcertificates.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimcertificates.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimconnectivitycheck.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimconnectivitycheck.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimcontenttypes.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimcontenttypes.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdeletedservices.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdeletedservices.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdeployment.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdeployment.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdiagnostics.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdiagnostics.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdocumentations.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimdocumentations.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimemailtemplates.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimemailtemplates.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimgatewayConfigConnections.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimgatewayConfigConnections.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimgateways.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimgateways.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimgroups.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimgroups.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimidentityprovider.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimidentityprovider.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimissues.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimissues.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimloggers.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimloggers.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimnamedvalues.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimnamedvalues.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimnetworkstatus.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimnetworkstatus.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimnotifications.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimnotifications.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimopenidconnectproviders.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimopenidconnectproviders.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimoutbounddependency.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimoutbounddependency.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicies.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicies.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicydescriptions.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicydescriptions.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicyfragments.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicyfragments.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicyrestrictions.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicyrestrictions.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicyrestrictionsvalidation.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimpolicyrestrictionsvalidation.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimportalconfigs.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimportalconfigs.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimportalrevisions.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimportalrevisions.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimportalsettings.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimportalsettings.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimprivatelink.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimprivatelink.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimproducts.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimproducts.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimproductsByTags.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimproductsByTags.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimquotas.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimquotas.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimregions.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimregions.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimreports.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimreports.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimschema.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimschema.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimsettings.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimsettings.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimskus.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimskus.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimsubscriptions.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimsubscriptions.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimtagresources.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimtagresources.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimtags.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimtags.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimtenant.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimtenant.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimusers.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimusers.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacebackends.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacebackends.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacecertificates.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacecertificates.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacediagnostics.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacediagnostics.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacelinks.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspacelinks.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspaceloggers.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspaceloggers.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspaces.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-apimworkspaces.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-definitions.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-definitions.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-operationStatuses.json
+  : method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  ? openapi/_original/microsoft-azure-api-management-apimanagement-resource-manager-Microsoft.ApiManagement-ApiManagement-stable-2024-05-01-operationStatuses.json.provenance.txt
+  : method: searched
+    evidence: declared in the artifact
   openapi/_original/microsoft-azure-api-management-rest-api-openapi.yaml:
     method: harvested
     evidence: fetched from https://github.com/Azure/azure-rest-api-specs/tree/main/specification/apimanagement/resource-manager/Microsoft.ApiManagement/ApiManagement/stable/2024-05-01
@@ -858,13 +1767,61 @@ artifacts:
   openapi/microsoft-azure-api-management-ai-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/microsoft-azure-api-management-aigatewayaliasresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewayapikeyresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewaymodelproviderresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewaymodelresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewaynameavailabilityoperations-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewayoperations-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewayresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewaytelemetryexporterresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewaytoolserverresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-aigatewayworkspaceresources-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-allpolicies-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-api-product-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-apidiagnostic-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apigateway-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apigatewayconfigconnection-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-apiissue-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apiissueattachment-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apiissuecomment-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apimanagementgatewayskus-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-apimanagementoperations-api-openapi.yml:
@@ -876,10 +1833,19 @@ artifacts:
   openapi/microsoft-azure-api-management-apimanagementserviceskus-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apimanagementworkspacelinks-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-apioperation-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apioperationpolicy-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-apioperationsbytag-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-apioperationtag-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-apipolicy-api-openapi.yml:
@@ -894,6 +1860,9 @@ artifacts:
   openapi/microsoft-azure-api-management-apis-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/microsoft-azure-api-management-apisbytag-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-apischema-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -915,21 +1884,66 @@ artifacts:
   openapi/microsoft-azure-api-management-authentication-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/microsoft-azure-api-management-authorization-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-authorizationaccesspolicy-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-authorizationconfirmconsentcode-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-authorizationloginlinks-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-authorizationprovider-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-authorizations-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-authorizationserver-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-backend-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-backendreconnect-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-cache-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-certificate-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-content-type-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-contenttypecontentitem-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-delegationsettings-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-deletedservice-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-diagnostic-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-documentation-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-email-template-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-email-templates-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-gateway-api-openapi.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-gatewayapi-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -960,6 +1974,9 @@ artifacts:
   openapi/microsoft-azure-api-management-graphqlapiresolver-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-graphqlapiresolverpolicy-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-group-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -969,6 +1986,12 @@ artifacts:
   openapi/microsoft-azure-api-management-health-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/microsoft-azure-api-management-identity-provider-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-issue-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-logger-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -978,18 +2001,66 @@ artifacts:
   openapi/microsoft-azure-api-management-namedvalue-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-networkstatus-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-notification-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-notificationrecipientemail-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-notificationrecipientuser-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-openidconnectprovider-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-operationresults-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-operations-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-outboundnetworkdependenciesendpoints-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-performconnectivitycheck-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-policy-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-policydescription-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-policyfragment-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-policyrestriction-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-policyrestrictions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-policyrestrictionsvalidations-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-portal-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/microsoft-azure-api-management-portalconfig-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-portalrevision-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-portalsettings-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-private-endpoint-connections-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-product-api-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -1014,13 +2085,37 @@ artifacts:
   openapi/microsoft-azure-api-management-products-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/microsoft-azure-api-management-productsbytag-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-productsubscription-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-productwiki-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-quotabycounterkeys-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-quotabyperiodkeys-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-region-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-reports-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-schema-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-signinsettings-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-signupsettings-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-skus-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-subscription-api-openapi.yml:
@@ -1032,6 +2127,9 @@ artifacts:
   openapi/microsoft-azure-api-management-tag-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-tag-resource-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-tagapilink-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -1041,9 +2139,24 @@ artifacts:
   openapi/microsoft-azure-api-management-tagproductlink-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-tenant-settings-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-tenantaccess-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-tenantaccessgit-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-tenantconfiguration-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-tenantconfigurationsyncstate-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-user-api-openapi.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-user-group-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -1054,6 +2167,9 @@ artifacts:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-user-token-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/microsoft-azure-api-management-userconfirmationpasswordsend-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/microsoft-azure-api-management-users-api-openapi.yml:
@@ -1279,8 +2395,8 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   packages/microsoft-azure-api-management-packages.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: declared in the artifact
   patterns/microsoft-azure-api-management-patterns.yml:
     method: derived
     evidence: declared in the artifact
